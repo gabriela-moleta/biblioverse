@@ -1,0 +1,32 @@
+.wrapper { display:flex; flex-direction:column; gap:32px; }
+.backBtn { background:none; border:none; color:#76b2ff; cursor:pointer; font-size:.8rem; align-self:flex-start; }
+.backBtn:hover { text-decoration:underline; }
+.top { display:flex; gap:40px; flex-wrap:wrap; }
+.coverWrapper { flex:0 0 240px; }
+.cover { width:100%; border-radius:12px; background:#111; border:1px solid #252a35; }
+.meta { flex:1; display:flex; flex-direction:column; gap:14px; }
+.meta h1 { font-size:2rem; margin:0; }
+.autor { opacity:.8; font-size:.9rem; }
+.tags { display:flex; gap:8px; flex-wrap:wrap; }
+.tags span { background:#232a39; color:#b8cee9; padding:4px 10px; border-radius:999px; font-size:.6rem; letter-spacing:.5px; text-transform:uppercase; }
+.actions { display:flex; gap:12px; flex-wrap:wrap; }
+.favBtn, .favActive { background:#2d3342; border:none; color:#d6e4f7; padding:10px 18px; border-radius:8px; font-size:.75rem; cursor:pointer; font-weight:600; }
+.favActive { background:#ffd70030; color:#ffd76a; }
+.secondaryBtn { background:#1d2330; color:#d6e2f3; padding:10px 18px; border-radius:8px; text-decoration:none; font-size:.75rem; font-weight:600; }
+.secondaryBtn:hover { background:#262f41; }
+.favBtn:hover { background:#353d4f; }
+.favActive:hover { background:#ffd70045; }
+.sinopse, .avaliacoes { background:#181b23; border:1px solid #222630; padding:20px 24px; border-radius:14px; }
+.sinopse h2, .avaliacoes h2 { margin:0 0 12px; font-size:1.1rem; }
+.notFound { display:flex; flex-direction:column; gap:12px; }
+.reviewList { list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:16px; }
+.reviewItem { background:#1e222b; border:1px solid #262c37; padding:12px 14px; border-radius:10px; display:flex; flex-direction:column; gap:6px; }
+.reviewHeader { display:flex; flex-wrap:wrap; gap:12px; align-items:center; font-size:.65rem; letter-spacing:.5px; text-transform:uppercase; opacity:.8; }
+.stars { color:#ffd76a; letter-spacing:1px; }
+.reviewComment { margin:0; font-size:.8rem; line-height:1.35; opacity:.9; }
+.reviewer { color:#9db4d3; }
+.reviewTime { opacity:.6; }
+@media (max-width:760px){
+  .top { gap:24px; }
+  .coverWrapper { flex:0 0 180px; }
+}

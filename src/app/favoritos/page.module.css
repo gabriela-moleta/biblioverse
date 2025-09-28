@@ -1,0 +1,13 @@
+.wrapper { display:flex; flex-direction:column; gap:32px; }
+.grid { display:grid; gap:20px; grid-template-columns:repeat(auto-fill,minmax(200px,1fr)); }
+.card { background:#181b23; border:1px solid #222630; padding:16px 16px 14px; border-radius:14px; display:flex; flex-direction:column; gap:10px; }
+.card h3 { margin:0; font-size:1rem; }
+.meta { font-size:.65rem; letter-spacing:.5px; text-transform:uppercase; opacity:.65; }
+.actions { display:flex; gap:8px; }
+.detailsBtn { text-decoration:none; background:#2d3342; color:#dce5f5; padding:6px 10px; border-radius:8px; font-size:.65rem; font-weight:600; }
+.detailsBtn:hover { background:#343d4f; }
+.removeBtn { background:#3a2430; color:#f2c0ca; border:none; padding:6px 10px; border-radius:8px; font-size:.65rem; font-weight:600; cursor:pointer; }
+.removeBtn:hover { background:#4a2d3c; }
+@media (max-width:640px){
+  .grid { grid-template-columns:repeat(auto-fill,minmax(160px,1fr)); }
+}

@@ -1,0 +1,15 @@
+.wrapper { display:flex; flex-direction:column; gap:40px; }
+.card { display:flex; gap:32px; flex-wrap:wrap; background:#181b23; border:1px solid #222630; padding:24px 28px; border-radius:18px; }
+.avatar { width:180px; height:180px; border-radius:16px; object-fit:cover; border:2px solid #232a34; }
+.info { flex:1; display:flex; flex-direction:column; gap:14px; }
+.info h2 { margin:0; font-size:1.6rem; }
+.bio { opacity:.9; line-height:1.4; }
+.meta { list-style:none; margin:0; padding:0; display:flex; gap:20px; flex-wrap:wrap; font-size:.8rem; }
+.links { display:flex; gap:16px; flex-wrap:wrap; }
+.links a { text-decoration:none; background:#2d3342; color:#dbe5f4; padding:10px 16px; border-radius:8px; font-size:.7rem; font-weight:600; }
+.links a:hover { background:#343d4f; }
+.section { background:#181b23; border:1px solid #222630; padding:24px 28px; border-radius:18px; }
+.section h3 { margin:0 0 12px; font-size:1.1rem; }
+@media (max-width:640px){
+  .avatar { width:140px; height:140px; }
+}
